@@ -1,7 +1,7 @@
 import { useSelector } from "react-redux";
 import SearchBar from "../components/SearchBar";
 import Tabs from "../components/Tabs";
-import ResultGrid from "../components/resultGrid";
+import ResultGrid from "../components/ResultGrid";
 
 
 const Home = () => {
@@ -13,7 +13,7 @@ const Home = () => {
       {query && (
         <div>
           <Tabs />
-          <ResultGrid />
+         <ResultGrid/>
         </div>
       )}
     </div>
