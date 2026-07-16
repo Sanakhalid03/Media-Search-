@@ -1,5 +1,5 @@
 import { useDispatch, useSelector } from "react-redux"
-import { setActiveTabs } from "../Redux/features/searchSlice"
+import { setActiveTabs } from "../redux/features/searchSlice"
 
 
 const Tabs = () => {

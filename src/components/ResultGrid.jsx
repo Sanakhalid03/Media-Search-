@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { fetchImg, fetchVideo } from "../api/mediaApi";
-import { setError, setLoading, setResults } from "../Redux/features/searchSlice";
+import { setError, setLoading, setResults } from "../redux/features/searchSlice";
 import ResultCard from "./ResultCard";
 import Loader from "./Loader";
 

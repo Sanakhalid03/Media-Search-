@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { useDispatch } from "react-redux"
-import { setQuery } from "../Redux/features/searchSlice"
+import { setQuery } from "../redux/features/searchSlice"
 import { Search } from "lucide-react"
 
 
