@@ -7,7 +7,7 @@ const ResultCard = ({item}) => {
  const dispatch=useDispatch()
  
   return (
-    <div className="w-50 h-45 md:w-75 md:h-65 rounded relative overflow-hidden justify-center ">
+    <div className="w-60 h-55 sm:w-50 sm:h-45 md:w-75 md:h-65 rounded relative overflow-hidden justify-center ">
         <a href={item.url} target="_blank" >
         {item.type === "photos" && <img src={item.src} className="w-full h-full object-cover"/> }
         {item.type === "videos" && <video autoPlay muted loop className="w-full h-full object-cover" src={item.src}></video> }
